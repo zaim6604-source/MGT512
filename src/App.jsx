@@ -9,7 +9,7 @@ import CountryGuide from './components/CountryGuide';
 import Process from './components/Process';
 import Testimonials from './components/Testimonials';
 import Gallery from './components/Gallery';
-import CtaBand from './components/CtaBand';
+import CtaBand from './components/CTABand';
 import Contact from './components/Contact';
 import Faqs from './components/Faqs';
 import Footer from './components/Footer';
